@@ -8,7 +8,10 @@ Links: [LinkedIn](https://www.linkedin.com/in/fernandodeandresorea) | [Resume](h
 
 -----
 
-Track my StockTrak portfolio! Active since 2024. Last performance update: 11.7.2026; [Feerdea StockTrak portfolio](https://1drv.ms/x/c/37107d93d172baba/IQCu-tylGAv4S4qoIObJtTClAVl32-cKhiErycsigy5WbOI?e=4GeYbu)
+Track my StockTrak portfolio! Active since 2024:
+
+- Last position: 12.2.2028; [Feerdea StockTrak position](https://1drv.ms/x/c/37107d93d172baba/IQD20qC_inP4Qa_kxMybpc7-AawLGt4hO4BjfcPK8OhyKdY?e=UVfzU2)
+- Last performance update: 11.7.2026; [Feerdea StockTrak portfolio](https://1drv.ms/x/c/37107d93d172baba/IQCu-tylGAv4S4qoIObJtTClAVl32-cKhiErycsigy5WbOI?e=4GeYbu)
 
 -----
 
