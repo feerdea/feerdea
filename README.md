@@ -40,7 +40,7 @@ Opinion - 'Nowadays': a few pages I write now and then on economics and investme
 - [NOWADAYS-1](https://1drv.ms/p/c/37107d93d172baba/IQB1C-v77lC1SqiPmFzGUtWyAWRhoDMf6ssdq0omRTbjbCA?e=BkayLY) /// June 2023
 - [NOWADAYS-2](https://1drv.ms/p/c/37107d93d172baba/IQAiiEyTrI47S5ZDkcdc9QPuAfrE5za1q_guxkBwhzInsCw?e=NIa6GU) /// November 2023
 - [NOWADAYS-3](https://1drv.ms/w/c/37107d93d172baba/IQDF4Ufu7tILTYcqrs-G8S5DAZdBmVH51RaL8gxqK4g_FwY?e=m92ghf) /// March 2025
-- [NOWADAYS-4](https://1drv.ms/w/c/37107d93d172baba/IQDgBa-v5-zoQbjy94wE17AUAfzbTad5J2wuaSHu6sGp4aU?e=xFU9RO) /// September 2025
+- [NOWADAYS-4](https://1drv.ms/w/c/37107d93d172baba/IQDgBa-v5-zoQbjy94wE17AUAfzbTad5J2wuaSHu6sGp4aU?e=xFU9RO) /// September 2026
 
 -----
 
