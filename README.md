@@ -20,9 +20,10 @@ Main Research as of 2026: [When do U.S. Small Caps outperform U.S. Larger Caps](
 
 Monthly opinion on financial markets:
 
-- [August 2026](https://1drv.ms/x/c/37107d93d172baba/IQBJfMdKxxbXSo3WTed5touBAb3ipK8qp00ZQNZJleNCcAE?e=WP8E6D)
-- [September 2026](https://1drv.ms/x/c/37107d93d172baba/IQDGYwFw40FERJ5nDmijUtnwAYCUk2M-1S0l1YwCzeWogDA?e=K0gEhO)
+- [November 2026](https://1drv.ms/x/c/37107d93d172baba/IQA8hCDLWGPNQaAcxdsNl0uCAb9beUTDhPzLNwnmW8nqiQA?e=aANQHT)
 - [October 2026](https://1drv.ms/x/c/37107d93d172baba/IQAO-NtYk53JTK_IzCJcaIwnATE3qXvGQyvWqCPtaORRaeY?e=ZRTUDy)
+- [September 2026](https://1drv.ms/x/c/37107d93d172baba/IQDGYwFw40FERJ5nDmijUtnwAYCUk2M-1S0l1YwCzeWogDA?e=K0gEhO)
+- [August 2026](https://1drv.ms/x/c/37107d93d172baba/IQBJfMdKxxbXSo3WTed5touBAb3ipK8qp00ZQNZJleNCcAE?e=WP8E6D)
 
 Databases:
 
